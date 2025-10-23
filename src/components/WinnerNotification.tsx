@@ -1,7 +1,8 @@
+
 "use client";
 
 import { useState, useEffect } from 'react';
-import { Trophy } from 'lucide-react';
+import Image from 'next/image';
 import { cn } from '@/lib/utils';
 
 const names = [
@@ -52,9 +53,13 @@ export function WinnerNotification() {
       )}
     >
       <div className="flex items-center gap-3">
-        <div className="flex h-10 w-10 items-center justify-center rounded-full bg-yellow-400">
-          <Trophy className="h-6 w-6 text-white" />
-        </div>
+        <Image 
+            src="https://s3.typebot.io/public/workspaces/cm8gbxl5b000ba3ncy4y16grd/typebots/cmgf6qv060007i604f4na2kac/blocks/bbj49dlhgax2t4ozvtn3w8x4?v=1761194583044"
+            alt="Ícone de prêmio"
+            width={40}
+            height={40}
+            className="rounded-full"
+        />
         <div>
           <p className="text-sm font-semibold text-gray-900">
             {winner.name} ganhou {winner.prize} na roleta!
