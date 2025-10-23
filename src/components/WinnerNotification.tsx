@@ -35,7 +35,7 @@ export function WinnerNotification() {
     const initialTimeout = setTimeout(showNotification, 3000);
     
     // Configura o intervalo para as notificações subsequentes
-    const interval = setInterval(showNotification, 7000);
+    const interval = setInterval(showNotification, 10000);
 
     return () => {
       clearTimeout(initialTimeout);

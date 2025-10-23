@@ -218,16 +218,6 @@ export const ParadisePagProvider = ({ children, onPaymentConfirm, testButtonRedi
                             {CHECKOUT_CONFIG.pixModalCopyButtonText}
                         </button>
                         
-                        <button onClick={handleNavigateToTestPage} style={{
-                            width: '100%', padding: '0.75rem', border: 'none',
-                            backgroundColor: '#6b7280',
-                            color: CHECKOUT_CONFIG.pixModalButtonTextColor,
-                            borderRadius: '4px', cursor: 'pointer',
-                            fontSize: '1rem', fontWeight: 'bold', marginBottom: '1rem'
-                        }}>
-                            Ir para Página de Teste
-                        </button>
-                        
                         <p style={{
                             fontSize: '0.9rem', color: CHECKOUT_CONFIG.pixModalSecurePaymentTextColor,
                             fontWeight: 'bold'
