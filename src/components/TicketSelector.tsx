@@ -79,6 +79,7 @@ export function TicketSelector({ showShareBox = false, hideFirstOption = false, 
   const ticketOptions = useMemo(() => {
     let options = hideFirstOption ? allTicketOptions.slice(1) : allTicketOptions;
     if (applyDiscount) {
+      options = [...options, { id: 9, tickets: 100000, price: 990.00, offerHash: 'COLOQUE_O_HASH_AQUI' }];
       return options.map(opt => ({
         ...opt,
         originalPrice: opt.price,
@@ -200,6 +201,14 @@ export function TicketSelector({ showShareBox = false, hideFirstOption = false, 
                         <Progress value={89} className="h-3 [&>div]:bg-orange-500" />
                     </div>
 
+                    <div className="mb-4 p-3 bg-green-100 border-l-4 border-green-500 rounded-r-lg text-green-800">
+                        <div className="flex items-center gap-3">
+                            <Gift className="h-8 w-8 text-green-600 shrink-0" />
+                            <div>
+                                <p className="font-bold text-base">Comprando qualquer valor você ganha um giro na roleta da sorte e concorre a até <span className="font-black">R$ 50.000</span>!</p>
+                            </div>
+                        </div>
+                    </div>
 
                     <div className="grid grid-cols-2 gap-3 mb-4">
                         {ticketOptions.map((option) => (
