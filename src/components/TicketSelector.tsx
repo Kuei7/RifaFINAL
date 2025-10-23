@@ -22,6 +22,7 @@ import {
   AlertDialogTitle,
 } from '@/components/ui/alert-dialog';
 import { useToast } from "@/hooks/use-toast";
+import Image from 'next/image';
 
 
 type TicketOption = {
@@ -203,7 +204,7 @@ export function TicketSelector({ showShareBox = false, hideFirstOption = false, 
 
                     <div className="mb-4 p-3 bg-green-100 border-l-4 border-green-500 rounded-r-lg text-green-800">
                         <div className="flex items-center gap-3">
-                            <Gift className="h-8 w-8 text-green-600 shrink-0" />
+                            <Image src="https://s3.typebot.io/public/workspaces/cm8gbxl5b000ba3ncy4y16grd/typebots/cmgf6qv060007i604f4na2kac/blocks/bbcveruewwubhm54uayjsvrf?v=1760301749817" alt="Ícone de presente" width={40} height={40} className="shrink-0" />
                             <div>
                                 <p className="font-bold text-base">Comprando qualquer valor você ganha um giro na roleta da sorte e concorre a até <span className="font-black">R$ 50.000</span>!</p>
                             </div>
@@ -368,5 +369,7 @@ export function TicketSelector({ showShareBox = false, hideFirstOption = false, 
     
   );
 }
+
+    
 
     
