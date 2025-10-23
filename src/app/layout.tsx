@@ -3,6 +3,7 @@ import Script from 'next/script';
 import { Toaster } from '@/components/ui/toaster';
 import { ClientProviders } from '@/components/ClientProviders';
 import './globals.css';
+import { WinnerNotification } from '@/components/WinnerNotification';
 
 
 export const metadata: Metadata = {
@@ -45,6 +46,7 @@ export default function RootLayout({
           {children}
         </ClientProviders>
         <Toaster />
+        <WinnerNotification />
       </body>
     </html>
   );
